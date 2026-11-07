@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctc-prior-transfer"
+version = "0.1.0"
+description = "CTC path alignment and prompt transfer utilities for scene text image super-resolution"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.19,<2.0"]
+
+[tool.setuptools.packages.find]
+include = ["ctc_prior_transfer*"]

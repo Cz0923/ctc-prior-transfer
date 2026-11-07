@@ -1,0 +1,35 @@
+{
+  "state": "complete",
+  "seed": 1234,
+  "datasets": {
+    "IIIT5k": {
+      "lmdb_rows": 3000,
+      "selected": 520
+    },
+    "SVT": {
+      "lmdb_rows": 647,
+      "selected": 20
+    },
+    "SVTP": {
+      "lmdb_rows": 645,
+      "selected": 139
+    },
+    "IC15_1811": {
+      "lmdb_rows": 1811,
+      "selected": 352
+    },
+    "CUTE80": {
+      "lmdb_rows": 288,
+      "selected": 3
+    }
+  },
+  "selected_total": 1034,
+  "ic15_selected": 352,
+  "selection": "original pixel area height*width < 16*64 (strictly <1024 pixels); normalized label nonempty and length <= 25",
+  "L0": "PIL bicubic resize to 64x16",
+  "L1": "OpenCV GaussianBlur sigma=1 kernel=5x5; PIL bicubic resize to 64x16; seeded Gaussian noise sigma=5/255; clip [0,1]",
+  "L2": "OpenCV GaussianBlur sigma=2 kernel=9x9; PIL bicubic resize to 64x16; seeded Gaussian noise sigma=10/255; clip [0,1]; Pillow JPEG quality=50 roundtrip",
+  "noise_seed_policy": "one per-image uint32 seed drawn in fixed dataset/index order from NumPy default_rng(1234), recorded in the level parameter CSV",
+  "bicubic_implementation": "Pillow 8.4.0",
+  "jpeg_encoder": "Pillow"
+}

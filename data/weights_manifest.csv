@@ -1,0 +1,32 @@
+component,filename,sha256,official_source,purpose,verification_source
+TATT,model_best_acc_0.pth,cddc602435880d64003feae465da77af1e4c88fe67c7cd66c9aaf8f11495c42a,https://github.com/mjq11302010044/TATT,super-resolution model,run manifest
+TATT,recognizer_best_acc_0.pth,c9eef1d03a04861613d0b15ac91c1af2b8c37596eca7ef4228fb41022e3f58fc,https://github.com/mjq11302010044/TATT,native TPG recognizer,run manifest
+C3-STISR,model_best_0.pth,4cc7fd446853c36434af130fd5c340012bdde00b7eddd2ae6030c23f50b7ccea,https://github.com/zhaominyiz/C3-STISR,super-resolution model,C3-STISR reproduction record
+C3-STISR,recognizer_best_0.pth,d67a0e40e52134f9e68c2691243a558116c33713b3fd77e172048f63ae4894a8,https://github.com/zhaominyiz/C3-STISR,native CRNN prompt recognizer,C3-STISR reproduction record
+DPMN-CRNN,model_tatt.pth,bb2359f1ee4751f4e7478546a2edd0aa9b3b1ea4201103bef5b43ccb997ef686,https://github.com/jdfxzzy/DPMN,TATT PSN in DPMN package,DPMN full-model run record
+DPMN-CRNN,model_best_0.pth,e6ef414fb05ad2abf2932ac7460f44421d63251a9a4ab9193b5626c95848abd2,https://github.com/jdfxzzy/DPMN,PGRM stage 0,DPMN full-model run record
+DPMN-CRNN,model_best_1.pth,5ce34affad6349b1858984ce2b1ca4b8be8b8b923f696517c4bc4f166082d999,https://github.com/jdfxzzy/DPMN,PGRM stage 1,DPMN full-model run record
+DPMN-CRNN,model_best_2.pth,336744b39984c64324b7d143e0012a3388d120aef385d26a1915905acdf0e441,https://github.com/jdfxzzy/DPMN,PGRM stage 2,DPMN full-model run record
+DPMN-CRNN,model_best_3.pth,e4b3a2e283efd7b3fa039f5c0e7b4e59568c7c3b917fd317331c311f6353ea22,https://github.com/jdfxzzy/DPMN,PGRM stage 3,DPMN full-model run record
+DPMN-CRNN,model_best_cmm.pth,c444f165a60bdd1f0b13e12f9838a7c067b6e7b9df83e984b31e75c05a8c13bc,https://github.com/jdfxzzy/DPMN,CMM module,DPMN full-model run record
+DPMN-CRNN,recognizer_best_0.pth,3a29ade4b86e8efc4da6d46254193c63550eafdacfee3334e94885a4ddc8dd9f,https://github.com/jdfxzzy/DPMN,VisionLAN recognizer,DPMN checkpoint package
+DPMN-CRNN,recognizer_best_1.pth,d9af368110f418a5455aaff1bfda08d289a753083bd3bcef71c1d1fb83653b89,https://github.com/jdfxzzy/DPMN,VisionLAN recognizer,DPMN checkpoint package
+DPMN-CRNN,recognizer_best_crnn.pth,77852b2bfb81336b777ceb3bcc3bf52aedbc3b41e8c7d33bc988a9ac010f600c,https://github.com/jdfxzzy/DPMN,CRNN recognizer,DPMN checkpoint package
+DPMN-MORAN,model_tatt.pth,6e467927b0cbbde2f5fe75d3cbdd5ed7f460413a7fe29d4147f0967f29eb8208,https://github.com/jdfxzzy/DPMN,TATT PSN in DPMN package,DPMN full-model run record
+DPMN-MORAN,model_best_0.pth,96d3920390a5ef8760ea1f40d384fe8743f14d5cf3300f2abf75d89d6a16906a,https://github.com/jdfxzzy/DPMN,PGRM stage 0,DPMN full-model run record
+DPMN-MORAN,model_best_1.pth,6881eab149c5cd744b96d9ba484c06df1b82b80b782d58beff5f0a579bb9bd90,https://github.com/jdfxzzy/DPMN,PGRM stage 1,DPMN full-model run record
+DPMN-MORAN,model_best_2.pth,d033ae0ba04b27a92819f9094450d1c7a51a35a42f4779dfbef75254019329ce,https://github.com/jdfxzzy/DPMN,PGRM stage 2,DPMN full-model run record
+DPMN-MORAN,model_best_3.pth,57fe202bf966a66ae3188ec9a054ffc1248dd84cf3fd9642a2e0eca4938a9861,https://github.com/jdfxzzy/DPMN,PGRM stage 3,DPMN full-model run record
+DPMN-MORAN,model_best_cmm.pth,3215b0ad36e5e271f051948b2f5381d24ff25832ae5463a16323cb5177a19dc6,https://github.com/jdfxzzy/DPMN,CMM module,DPMN full-model run record
+DPMN-MORAN,recognizer_best_0.pth,35893783b1ebc7046cd7921c7a95ae9e81055490a6a2f93e2966ed115350ccba,https://github.com/jdfxzzy/DPMN,VisionLAN recognizer,DPMN checkpoint package
+DPMN-MORAN,recognizer_best_1.pth,3a84c93faaefa7c80518d592ddb32f0493e7216ed80e7b0342c2bd4eea4d09f2,https://github.com/jdfxzzy/DPMN,VisionLAN recognizer,DPMN checkpoint package
+DPMN-MORAN,recognizer_best_2.pth,12c59cb1b4da9024cf8b8d6816d837aecd87d07536232ce5ec42cfb91424e5ac,https://github.com/jdfxzzy/DPMN,VisionLAN recognizer,DPMN checkpoint package
+DPMN-MORAN,recognizer_best_crnn.pth,6446b9802b52a49cca9209abdeb1bc2e36777802fe64e5c40963bc28f6f16301,https://github.com/jdfxzzy/DPMN,CRNN recognizer,DPMN checkpoint package
+ASTER,aster.pth.tar,c2d730c1f96357bb605bc7ef5d263537c4b0ec47de9491c766eda3132cdd6021,https://github.com/ayumiymk/aster.pytorch,scoring recognizer,scoring checkpoint record
+MORAN,moran.pth,702b5caea05857fef53cd8827651879a0d010e4d95457ef04994faa2eec1c2c0,https://github.com/Canjie-Luo/MORAN_v2,scoring recognizer,scoring checkpoint record
+CRNN,crnn.pth,f64f53a94741004c8beef9f19d6e0d899d0bf844ee2d945443f7d493474f09a1,https://github.com/meijieru/crnn.pytorch,scoring recognizer,run manifest
+MGP-STR,mgp_str_base_patch4_32_128.pth,ba433f39a3f4f5be11e3ba58fd62ce6398c7a30bf16edba7eb50d5d37e59e4dd,https://github.com/AlibabaResearch/AdvancedLiterateMachinery,scoring recognizer,scoring checkpoint record
+PARSeq,parseq-bb5792a6.pt,bb5792a68e367476abca029cbf8699abc805f3d3dc7e57aae45c8ec4f7b7cd00,https://github.com/baudm/parseq,low-resolution prompt recognizer,local checkpoint SHA256
+TRBA,trba-cfaed284.pt,cfaed2844cbb0f1547b8789f4d75c3220225f62fcfa556752582c65634bbc9bd,https://github.com/baudm/parseq,external low-resolution prompt recognizer,run record
+ViTSTR,vitstr-26d0fcf4.pt,26d0fcf4ed83d4af268c6b2371d20afe15a6e78aae619f32bc193636ef6ede30,https://github.com/baudm/parseq,external low-resolution prompt recognizer,run record
+ABINet,abinet-1d1e373e.pt,1d1e373e6d08bde09500a015436b87ae0f4c9bbd844c8c4fc7a8d9e3628325a7,https://github.com/baudm/parseq,external low-resolution prompt recognizer,run record

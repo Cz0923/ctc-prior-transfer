@@ -1,0 +1,64 @@
+{
+  "records": [
+    {
+      "model": "DPMN-author-TATT-CRNN",
+      "condition": "D1",
+      "examiner": "ASTER",
+      "scope": "full",
+      "metric": "absolute_paper_difference_pp",
+      "value": 0.36338897781843116,
+      "N": 4373,
+      "source": "DPMN author reproduction (CRNN prompt branch)"
+    },
+    {
+      "model": "DPMN-author-TATT-CRNN",
+      "condition": "D1",
+      "examiner": "CRNN",
+      "scope": "full",
+      "metric": "absolute_paper_difference_pp",
+      "value": 0.089970272124404,
+      "N": 4373,
+      "source": "DPMN author reproduction (CRNN prompt branch)"
+    },
+    {
+      "model": "DPMN-author-TATT-CRNN",
+      "condition": "D1",
+      "examiner": "MORAN",
+      "scope": "full",
+      "metric": "absolute_paper_difference_pp",
+      "value": 0.18402927052366636,
+      "N": 4373,
+      "source": "DPMN author reproduction (CRNN prompt branch)"
+    },
+    {
+      "model": "DPMN-author-TATT-MORAN",
+      "condition": "D1",
+      "examiner": "ASTER",
+      "scope": "full",
+      "metric": "absolute_paper_difference_pp",
+      "value": 0.3226389206494389,
+      "N": 4373,
+      "source": "DPMN author reproduction (MORAN prompt branch)"
+    },
+    {
+      "model": "DPMN-author-TATT-MORAN",
+      "condition": "D1",
+      "examiner": "CRNN",
+      "scope": "full",
+      "metric": "absolute_paper_difference_pp",
+      "value": 0.13570546535559203,
+      "N": 4373,
+      "source": "DPMN author reproduction (MORAN prompt branch)"
+    },
+    {
+      "model": "DPMN-author-TATT-MORAN",
+      "condition": "D1",
+      "examiner": "MORAN",
+      "scope": "full",
+      "metric": "absolute_paper_difference_pp",
+      "value": 0.18185227532586623,
+      "N": 4373,
+      "source": "DPMN author reproduction (MORAN prompt branch)"
+    }
+  ]
+}

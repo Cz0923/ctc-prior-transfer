@@ -1,0 +1,29 @@
+{
+  "D1_TATT_LR": {
+    "N": 4373,
+    "batch_size": 64,
+    "batches": 69,
+    "TATT_original_batch_mean_psnr": 21.531168094579723,
+    "TATT_original_batch_mean_ssim": 0.7908558102621548,
+    "per_image_mean_psnr": 22.31710882359175,
+    "per_image_mean_ssim": 0.790933961249341
+  },
+  "E3_same_image_CTC": {
+    "N": 4373,
+    "batch_size": 64,
+    "batches": 69,
+    "TATT_original_batch_mean_psnr": 21.588248957758363,
+    "TATT_original_batch_mean_ssim": 0.7904638751693394,
+    "per_image_mean_psnr": 22.295861170707894,
+    "per_image_mean_ssim": 0.7905642901790679
+  },
+  "Bicubic": {
+    "N": 4373,
+    "batch_size": 64,
+    "batches": 69,
+    "TATT_original_batch_mean_psnr": 20.679133622542672,
+    "TATT_original_batch_mean_ssim": 0.6972382915192756,
+    "per_image_mean_psnr": 21.294658474646305,
+    "per_image_mean_ssim": 0.6975374666315016
+  }
+}
