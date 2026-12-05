@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-05 (second update) — C3-STISR donor rows re-run
+
+- Re-ran the ABINet / TRBA / ViTSTR rows of Supplementary Table S3 with the final
+  phase27 C3-STISR pipeline (same cached donor prompts, four evaluators).  The
+  three rows and the PARSeq row now share one original-prior baseline (64.50% on
+  the 3,473 held-out images), removing the 64.50 vs 64.47 inconsistency that came
+  from mixing two earlier C3-STISR inference runs.
+- New held-out ASTER results: ABINet 68.79% (+4.29, 95% CI [3.40, 5.21]), TRBA
+  68.33% (+3.83, [2.97, 4.75]), ViTSTR 68.47% (+3.97, [3.08, 4.90]); all CI
+  lower bounds are positive.
+- Added `results/final/per_image/cross_model/C3_STISR_donor_recognizers.csv` and
+  `results/final/aggregates/phase28_c3_donor_metrics.json`; updated
+  `results/final/manuscript_tableS3_external_recognizers.csv`.
+
 ## 2026-12-05 — final results sync (manuscript tables)
 
 - Added `results/final/` with the per-image ledgers and aggregate tables behind the

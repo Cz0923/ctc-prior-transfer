@@ -1,0 +1,5 @@
+external_recognizer,direct_recognition_percent,TATT_original,TATT_aligned,TATT_gain_pp,C3_original,C3_aligned,C3_gain_pp,source
+PARSeq,76.01,62.89,68.62,+5.73,64.50,69.65,+5.15,TATT main ledger; results/final/per_image/cross_model/C3_STISR_TextZoom.csv (strict)
+ABINet,73.05,62.89,67.87,+4.98,64.50,68.79,+4.29,results/final/per_image/cross_model/C3_STISR_donor_recognizers.csv (strict)
+TRBA,73.08,62.89,67.00,+4.12,64.50,68.33,+3.83,results/final/per_image/cross_model/C3_STISR_donor_recognizers.csv (strict)
+ViTSTR,72.16,62.89,67.15,+4.26,64.50,68.47,+3.97,results/final/per_image/cross_model/C3_STISR_donor_recognizers.csv (strict)
