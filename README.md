@@ -2,9 +2,8 @@
 
 Code and per-image result ledgers for the manuscript
 
-> Z. Zheng, H. Kong, *Training-Free Text Prior Replacement via CTC Forced
-> Alignment for Scene Text Image Super-Resolution*, Pattern Recognition Letters
-> (under review).
+> *Training-Free Text Prior Replacement via CTC Forced
+> Alignment for Scene Text Image Super-Resolution*, Pattern Recognition Letters.
 
 This repository contains the CTC path alignment, the comparison prompt encodings,
 the two position-matching baselines (substitution and edit-distance matching), and
