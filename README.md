@@ -188,20 +188,6 @@ LICENSE
 requirements.txt
 ```
 
-## Citation
-
-If you use this implementation, please cite the accompanying manuscript:
-
-```bibtex
-@article{zheng2026ctcprior,
-  title   = {Training-Free Text Prior Replacement via {CTC} Forced Alignment for
-             Scene Text Image Super-Resolution},
-  author  = {Zheng, Zibo and Kong, Hoiio},
-  journal = {Pattern Recognition Letters},
-  year    = {2026},
-  note    = {Under review}
-}
-```
 
 and cite the upstream TATT, DPMN, C3-STISR, PARSeq and recognition-model papers
 listed in their official repositories.
