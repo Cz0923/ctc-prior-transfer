@@ -1,0 +1,3842 @@
+[
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.57875231624459,
+    "correct": 1256,
+    "total": 1619,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 62.7214741318214,
+    "correct": 885,
+    "total": 1411,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 45.346239761727475,
+    "correct": 609,
+    "total": 1343,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.885890692888175,
+    "correct": 2750,
+    "total": 4373,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.83446571957998,
+    "correct": 1163,
+    "total": 1619,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 59.6739900779589,
+    "correct": 842,
+    "total": 1411,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.59121370067014,
+    "correct": 572,
+    "total": 1343,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 58.929796478390124,
+    "correct": 2577,
+    "total": 4373,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.272390364422485,
+    "correct": 992,
+    "total": 1619,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.87030474840539,
+    "correct": 746,
+    "total": 1411,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 39.24050632911393,
+    "correct": 527,
+    "total": 1343,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.79510633432426,
+    "correct": 2265,
+    "total": 4373,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 80.79061148857319,
+    "correct": 1308,
+    "total": 1619,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.194188518781,
+    "correct": 934,
+    "total": 1411,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.88830975428146,
+    "correct": 670,
+    "total": 1343,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.59044134461467,
+    "correct": 2912,
+    "total": 4373,
+    "reused_from": "R0"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 78.13465101914763,
+    "correct": 1265,
+    "total": 1619,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 62.65060240963855,
+    "correct": 884,
+    "total": 1411,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 45.1228592702904,
+    "correct": 606,
+    "total": 1343,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 63.000228675966156,
+    "correct": 2755,
+    "total": 4373,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 72.01976528721433,
+    "correct": 1166,
+    "total": 1619,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 59.81573352232459,
+    "correct": 844,
+    "total": 1411,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.516753536857784,
+    "correct": 571,
+    "total": 1343,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 59.02126686485251,
+    "correct": 2581,
+    "total": 4373,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.76652254478073,
+    "correct": 1000,
+    "total": 1619,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.94117647058823,
+    "correct": 747,
+    "total": 1411,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 38.86820551005212,
+    "correct": 522,
+    "total": 1343,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.88657672078664,
+    "correct": 2269,
+    "total": 4373,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 80.79061148857319,
+    "correct": 1308,
+    "total": 1619,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 65.98157335223246,
+    "correct": 931,
+    "total": 1411,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.739389426656736,
+    "correct": 668,
+    "total": 1343,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.4761033615367,
+    "correct": 2907,
+    "total": 4373,
+    "reused_from": "R0-s2"
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.76405188387893,
+    "correct": 1259,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 62.367115520907156,
+    "correct": 880,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 45.346239761727475,
+    "correct": 609,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.84015549965699,
+    "correct": 2748,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.77269919703521,
+    "correct": 1162,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 60.524450744153086,
+    "correct": 854,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.44229337304542,
+    "correct": 570,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 59.13560484793048,
+    "correct": 2586,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.58122297714639,
+    "correct": 997,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 53.01204819277108,
+    "correct": 748,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 39.38942665673864,
+    "correct": 529,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 52.00091470386462,
+    "correct": 2274,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 81.03767757875232,
+    "correct": 1312,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.26506024096386,
+    "correct": 935,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.96276991809382,
+    "correct": 671,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.72764692430826,
+    "correct": 2918,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.51698579369982,
+    "correct": 1255,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 62.08362863217576,
+    "correct": 876,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 45.1228592702904,
+    "correct": 606,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.588611936885435,
+    "correct": 2737,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.83446571957998,
+    "correct": 1163,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 59.74486180014174,
+    "correct": 843,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 41.921072226358895,
+    "correct": 563,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 58.74685570546536,
+    "correct": 2569,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.272390364422485,
+    "correct": 992,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.87030474840539,
+    "correct": 746,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 38.79374534623976,
+    "correct": 521,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.65790075463069,
+    "correct": 2259,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 80.91414453366275,
+    "correct": 1310,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.194188518781,
+    "correct": 934,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.4415487714073,
+    "correct": 664,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.4989709581523,
+    "correct": 2908,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.82581840642372,
+    "correct": 1260,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 61.65839829907867,
+    "correct": 870,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 44.899478778853315,
+    "correct": 603,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.49714155042305,
+    "correct": 2733,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.52563310685609,
+    "correct": 1158,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 59.88660524450744,
+    "correct": 845,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.14445271779598,
+    "correct": 566,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 58.74685570546536,
+    "correct": 2569,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.5194564546016,
+    "correct": 996,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.94117647058823,
+    "correct": 747,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 38.7192851824274,
+    "correct": 520,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.74937114109307,
+    "correct": 2263,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 81.22297714638665,
+    "correct": 1315,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.194188518781,
+    "correct": 934,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.59046909903202,
+    "correct": 666,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.65904413446147,
+    "correct": 2915,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.82581840642372,
+    "correct": 1260,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 61.44578313253012,
+    "correct": 867,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 44.973938942665676,
+    "correct": 604,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.45140635719186,
+    "correct": 2731,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.77269919703521,
+    "correct": 1162,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 59.390503189227495,
+    "correct": 838,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.44229337304542,
+    "correct": 570,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 58.76972330208095,
+    "correct": 2570,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.14885731933292,
+    "correct": 990,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.87030474840539,
+    "correct": 746,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 38.86820551005212,
+    "correct": 522,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.63503315801509,
+    "correct": 2258,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 80.85237801111798,
+    "correct": 1309,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.12331679659816,
+    "correct": 933,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.739389426656736,
+    "correct": 668,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.5447061513835,
+    "correct": 2910,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 79.1846819024089,
+    "correct": 1282,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 63.99716513111269,
+    "correct": 903,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 46.76098287416232,
+    "correct": 628,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 64.3265492796707,
+    "correct": 2813,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 73.44039530574429,
+    "correct": 1189,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 60.66619418851878,
+    "correct": 856,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 44.452717795979154,
+    "correct": 597,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 60.416190258403844,
+    "correct": 2642,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 62.26065472513898,
+    "correct": 1008,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.303330970942596,
+    "correct": 738,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 40.13402829486225,
+    "correct": 539,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 52.252458266636175,
+    "correct": 2285,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.49660284126004,
+    "correct": 1368,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 69.24167257264351,
+    "correct": 977,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 51.45197319434103,
+    "correct": 691,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 69.42602332494855,
+    "correct": 3036,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 78.875849289685,
+    "correct": 1277,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 64.63501063075833,
+    "correct": 912,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 47.58004467609829,
+    "correct": 639,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 64.66956322890464,
+    "correct": 2828,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 73.87276096355775,
+    "correct": 1196,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 60.878809355067325,
+    "correct": 859,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 44.30379746835443,
+    "correct": 595,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 60.59913103132861,
+    "correct": 2650,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 63.31068560840025,
+    "correct": 1025,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.657689581856836,
+    "correct": 743,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 39.83618763961281,
+    "correct": 535,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 52.664075005716896,
+    "correct": 2303,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 83.81717109326745,
+    "correct": 1357,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 68.67469879518072,
+    "correct": 969,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 51.60089352196575,
+    "correct": 693,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 69.03727418248342,
+    "correct": 3019,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 79.12291537986411,
+    "correct": 1281,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 64.42239546420979,
+    "correct": 909,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 46.68652271034996,
+    "correct": 627,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 64.41801966613309,
+    "correct": 2817,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 74.6757257566399,
+    "correct": 1209,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 60.59532246633593,
+    "correct": 855,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 44.37825763216679,
+    "correct": 596,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 60.827806997484565,
+    "correct": 2660,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 62.07535515750463,
+    "correct": 1005,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 51.38199858256556,
+    "correct": 725,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 39.38942665673864,
+    "correct": 529,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.65790075463069,
+    "correct": 2259,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 83.940704138357,
+    "correct": 1359,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 69.31254429482637,
+    "correct": 978,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 51.74981384959047,
+    "correct": 695,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 69.33455293848617,
+    "correct": 3032,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.85237801111798,
+    "correct": 1309,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.3359319631467,
+    "correct": 936,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.10126582278481,
+    "correct": 646,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.11022181568717,
+    "correct": 2891,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 75.23162445954293,
+    "correct": 1218,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 63.1467044649185,
+    "correct": 891,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 45.346239761727475,
+    "correct": 609,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 62.15412760118912,
+    "correct": 2718,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 64.05188387893762,
+    "correct": 1037,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 56.130403968816445,
+    "correct": 792,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.474311243484735,
+    "correct": 557,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.562085524811344,
+    "correct": 2386,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.9289684990735,
+    "correct": 1375,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 69.950389794472,
+    "correct": 987,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 52.34549516008935,
+    "correct": 703,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.08918362680082,
+    "correct": 3065,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.66707844348363,
+    "correct": 1306,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.6194188518781,
+    "correct": 940,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.62248696947133,
+    "correct": 653,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.29316258861193,
+    "correct": 2899,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 74.79925880172947,
+    "correct": 1211,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 62.863217576187104,
+    "correct": 887,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 45.64408041697692,
+    "correct": 613,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 61.99405442487995,
+    "correct": 2711,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 64.66954910438542,
+    "correct": 1047,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 55.988660524450744,
+    "correct": 790,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.027550260610575,
+    "correct": 551,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.60782071804253,
+    "correct": 2388,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.99073502161828,
+    "correct": 1376,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 69.87951807228916,
+    "correct": 986,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 52.49441548771407,
+    "correct": 705,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.13491882003201,
+    "correct": 3067,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.91414453366275,
+    "correct": 1310,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.54854712969525,
+    "correct": 939,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.10126582278481,
+    "correct": 646,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.20169220214956,
+    "correct": 2895,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 75.47869054972205,
+    "correct": 1222,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 63.1467044649185,
+    "correct": 891,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 45.19731943410275,
+    "correct": 607,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 62.199862794420305,
+    "correct": 2720,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 64.7313156269302,
+    "correct": 1048,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 55.84691708008505,
+    "correct": 788,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.77215189873418,
+    "correct": 561,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.813629087582896,
+    "correct": 2397,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.99073502161828,
+    "correct": 1376,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 70.0921332388377,
+    "correct": 989,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 52.41995532390171,
+    "correct": 704,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.18065401326321,
+    "correct": 3069,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 79.92588017294626,
+    "correct": 1294,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.26506024096386,
+    "correct": 935,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.771407297096054,
+    "correct": 655,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 65.950148639378,
+    "correct": 2884,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 74.30512662137122,
+    "correct": 1203,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 62.863217576187104,
+    "correct": 887,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.31422189128816,
+    "correct": 622,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 62.01692202149554,
+    "correct": 2712,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 63.68128474366893,
+    "correct": 1031,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 56.27214741318214,
+    "correct": 794,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.921072226358895,
+    "correct": 563,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.60782071804253,
+    "correct": 2388,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.06423718344656,
+    "correct": 1361,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 70.30474840538625,
+    "correct": 992,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 52.94117647058823,
+    "correct": 711,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.06631603018523,
+    "correct": 3064,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.42001235330451,
+    "correct": 1302,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.6194188518781,
+    "correct": 940,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.92032762472078,
+    "correct": 657,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.29316258861193,
+    "correct": 2899,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 74.86102532427424,
+    "correct": 1212,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 63.430191353649896,
+    "correct": 895,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.01638123603872,
+    "correct": 618,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 62.314200777498286,
+    "correct": 2725,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 63.24891908585547,
+    "correct": 1024,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 56.555634301913535,
+    "correct": 798,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.921072226358895,
+    "correct": 563,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.53921792819575,
+    "correct": 2385,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.86720197652872,
+    "correct": 1374,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 70.5173635719348,
+    "correct": 995,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.090096798212954,
+    "correct": 713,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.47793276926595,
+    "correct": 3082,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.23471278567017,
+    "correct": 1299,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.3359319631467,
+    "correct": 936,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 49.218168279970214,
+    "correct": 661,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.22455979876516,
+    "correct": 2896,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 73.62569487337863,
+    "correct": 1192,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 62.7214741318214,
+    "correct": 885,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 45.793000744601635,
+    "correct": 615,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 61.55957008918363,
+    "correct": 2692,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 62.940086473131565,
+    "correct": 1019,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 55.6343019135365,
+    "correct": 785,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.69769173492182,
+    "correct": 560,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.05899839926823,
+    "correct": 2364,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.6201358863496,
+    "correct": 1370,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 71.01346562721474,
+    "correct": 1002,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.68577810871184,
+    "correct": 721,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.7294763320375,
+    "correct": 3093,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 82.76714021000618,
+    "correct": 1340,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 68.39121190644933,
+    "correct": 965,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 49.4415487714073,
+    "correct": 664,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 67.89389435170364,
+    "correct": 2969,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 77.64051883878938,
+    "correct": 1257,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 64.98936924167258,
+    "correct": 917,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.2397617274758,
+    "correct": 621,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 63.91493254058999,
+    "correct": 2795,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 67.57257566399012,
+    "correct": 1094,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 57.76045357902197,
+    "correct": 815,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 43.11243484735667,
+    "correct": 579,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 56.894580379602104,
+    "correct": 2488,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 85.85546633724522,
+    "correct": 1390,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 71.01346562721474,
+    "correct": 1002,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.68577810871184,
+    "correct": 721,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 1234,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 71.18682826434942,
+    "correct": 3113,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 82.3965410747375,
+    "correct": 1334,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 68.10772501771793,
+    "correct": 961,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 49.4415487714073,
+    "correct": 664,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 67.66521838554767,
+    "correct": 2959,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 77.64051883878938,
+    "correct": 1257,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 65.41459957476967,
+    "correct": 923,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.31422189128816,
+    "correct": 622,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 64.07500571689916,
+    "correct": 2802,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 67.01667696108709,
+    "correct": 1085,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 57.618710134656276,
+    "correct": 813,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 43.18689501116902,
+    "correct": 580,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 56.66590441344615,
+    "correct": 2478,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 86.04076590487955,
+    "correct": 1393,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 70.5173635719348,
+    "correct": 995,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.98361876396128,
+    "correct": 725,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 2026,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 71.18682826434942,
+    "correct": 3113,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 82.58184064237183,
+    "correct": 1337,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 67.96598157335224,
+    "correct": 959,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 49.8138495904691,
+    "correct": 669,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 67.80242396524125,
+    "correct": 2965,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 77.8875849289685,
+    "correct": 1261,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 65.27285613040397,
+    "correct": 921,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.01638123603872,
+    "correct": 618,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 64.02927052366796,
+    "correct": 2800,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 66.95491043854231,
+    "correct": 1084,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 57.68958185683912,
+    "correct": 814,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 43.410275502606105,
+    "correct": 583,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 56.734507203292935,
+    "correct": 2481,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 85.73193329215565,
+    "correct": 1388,
+    "total": 1619,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 71.01346562721474,
+    "correct": 1002,
+    "total": 1411,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.90915860014892,
+    "correct": 724,
+    "total": 1343,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": 3407,
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 71.20969586096501,
+    "correct": 3114,
+    "total": 4373,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.82581840642372,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 62.57973068745571,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 45.27177959791512,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.90875828950377,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.87564340127649,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 60.00472478147886,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.516753536857784,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 59.028889397057696,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.540045295449865,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.94117647058823,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 39.166046165301566,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.89419925299185,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 80.87296685196624,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.14694070399244,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.86348969967734,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G0",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.59806387681988,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 77.72287420218242,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 61.72927002126152,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 44.998758997269796,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 62.51238661483345,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 71.71093267449042,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 59.6739900779589,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 42.1692727724001,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 58.754478237670554,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 61.313568046119,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.89392865579967,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 38.79374534623976,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 51.680768351246286,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 80.9964998970558,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 66.17056461138672,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 49.59046909903202,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G1",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 66.56757374799908,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 79.06114885731934,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 64.35152374202694,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 47.00918342020352,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 64.47137739156948,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 73.99629400864733,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 60.71344200330734,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 44.37825763216679,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 60.614376095739004,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 62.54889849701462,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 52.114339711788325,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 39.78654753040456,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 52.19147800899458,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.08482602429483,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 69.07630522088353,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 51.60089352196575,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G2",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 69.26595014863938,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.81120032942145,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.50129931490669,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.27500620501365,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.20169220214956,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 75.16985793699814,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 63.05220883534137,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 45.395879870935715,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 62.116014940163126,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 64.48424953675108,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 55.988660524450744,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.424671134276494,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.661178443478924,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.97014618077002,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 69.9740137018663,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 52.41995532390171,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G3",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.13491882003201,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 80.19353510397366,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 66.40680368532956,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 48.96996773392902,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 66.15595700891835,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 74.2639489396747,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 63.0049610205528,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.04120129064284,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 61.963564296059154,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 63.290096767551994,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 56.154027876210726,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 41.846612062546534,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 54.402012348502176,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 84.5171916821083,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 70.61185920151193,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.23901712583768,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G4",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 70.42457504382956,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "easy",
+    "accuracy_percent": 82.58184064237184,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "medium",
+    "accuracy_percent": 68.15497283250649,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "hard",
+    "accuracy_percent": 49.56564904442789,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "ASTER",
+    "subset": "weighted",
+    "accuracy_percent": 67.78717890083085,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "easy",
+    "accuracy_percent": 77.72287420218241,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "medium",
+    "accuracy_percent": 65.2256083156154,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "hard",
+    "accuracy_percent": 46.19012161826756,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MORAN",
+    "subset": "weighted",
+    "accuracy_percent": 64.00640292705236,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "easy",
+    "accuracy_percent": 67.18138768787317,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "medium",
+    "accuracy_percent": 57.68958185683912,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "hard",
+    "accuracy_percent": 43.23653512037726,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "CRNN",
+    "subset": "weighted",
+    "accuracy_percent": 56.76499733211373,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "easy",
+    "accuracy_percent": 85.87605517809347,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "medium",
+    "accuracy_percent": 70.84809827545476,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "hard",
+    "accuracy_percent": 53.85951849094068,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  },
+  {
+    "group": "G5",
+    "seed": "mean",
+    "recognizer": "MGP-STR",
+    "subset": "weighted",
+    "accuracy_percent": 71.19445079655462,
+    "correct": null,
+    "total": null,
+    "reused_from": null
+  }
+]

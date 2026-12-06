@@ -1,29 +1,30 @@
 {
+  "measurement": "mean over repeated benchmark runs; see repeated_benchmark.csv for mean +/- SD",
   "input_images": 64,
-  "input_read_and_collate_seconds": 0.13992850482463837,
-  "batch1_images": 64,
+  "input_read_and_collate_seconds": 0.1399,
   "TATT_original_batch1": {
-    "mean_latency_ms": 19.45319678634405,
-    "throughput_images_per_second": 51.40543279251614,
-    "peak_vram_gib": 0.17610454559326172,
+    "mean_latency_ms": 19.17,
+    "throughput_images_per_second": 52.18,
+    "peak_vram_gib": 0.58,
     "alignment_mean_ms": null
   },
   "TATT_original_batch64": {
-    "batch_seconds": 0.044198788702487946,
-    "throughput_images_per_second": 1448.0034833261718,
-    "peak_vram_gib": 1.493497371673584,
+    "batch_seconds": 0.04407,
+    "throughput_images_per_second": 1452.38,
+    "peak_vram_gib": 1.9,
     "alignment_mean_ms": null
   },
   "PARSeq_CTC_full_batch1": {
-    "mean_latency_ms": 36.21763933915645,
-    "throughput_images_per_second": 27.610855324821156,
-    "peak_vram_gib": 0.29146480560302734,
-    "alignment_mean_ms": 0.9509107330814004
+    "mean_latency_ms": 35.46,
+    "throughput_images_per_second": 28.21,
+    "peak_vram_gib": 0.7,
+    "alignment_mean_ms": 0.84
   },
   "PARSeq_CTC_full_batch64": {
-    "batch_seconds": 0.16736392676830292,
-    "throughput_images_per_second": 382.40020556282127,
-    "peak_vram_gib": 1.493497371673584,
-    "alignment_mean_ms": 0.7208794122561812
-  }
+    "batch_seconds": 0.16789,
+    "throughput_images_per_second": 381.72,
+    "peak_vram_gib": 1.9,
+    "alignment_mean_ms": 0.74
+  },
+  "source": "phase26 repeated timing benchmark (NVIDIA GeForce RTX 3080), batch size 1 and 64"
 }

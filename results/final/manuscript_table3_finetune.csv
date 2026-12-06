@@ -1,0 +1,8 @@
+method,training_required,ASTER_percent,gain_pp,source
+"TATT, original prior (reproduced)",no,63.09,,results/textzoom/tatt/tatt_per_image.csv
+"Fine-tuning (uniform, transfer module only)",yes,64.47,+1.38,results/final/per_image/finetune_main/G2
+"Fine-tuning (uniform, transfer + prior module)",yes,66.20,+3.11,results/final/per_image/finetune_main/G3
+"Fine-tuning (uniform, entire network)",yes,66.16,+3.06,results/final/per_image/finetune_main/G4
+"Fine-tuning (aligned, transfer + prior module)",yes,67.79,+4.70,results/final/per_image/finetune_main/G5
+TATT + CTC forced alignment (ours),no,68.58,+5.49,results/textzoom/tatt/tatt_per_image.csv
+"NCAP (recognizer replacement and retraining, reported)",yes,68.1,,published paper

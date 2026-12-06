@@ -1,0 +1,4 @@
+degradation_level,N,original_prior,aligned_prior,gain_pp,source
+L0: bicubic downscaling only,1034,87.91,90.81,+2.90,results/final/per_image/independent/TATT_L*.csv (strict convention)
+L1: Gaussian blur and Gaussian noise,1034,73.98,82.79,+8.80,results/final/per_image/independent/TATT_L*.csv (strict convention)
+L2: stronger blur and noise plus JPEG compression,1034,13.64,25.92,+12.28,results/final/per_image/independent/TATT_L*.csv (strict convention)
