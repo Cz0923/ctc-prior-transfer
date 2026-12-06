@@ -1,0 +1,5 @@
+component,filename,sha256,source,purpose
+TATT validation-selected (T'),model_best_acc_0.pth,b48b27feee969cffb6992c21f698bc0ab701d1abfda638eaee8f94ee1ea8570c,"trained by us, stage 1 epoch 238",SR model for Supplementary Table S1 and Section 5.4
+TATT validation-selected (T'),recognizer_best_acc_0.pth,8b046ea82766f3a1ab1800d7d9e699011ca277c75f7e2fd98d57350702a065cc,"trained by us",built-in CTC recognizer of T'
+TATT last epoch (T'-last),model_best_acc_0.pth,0f270f60e69a4a60d218820866279c8aac3427273444b3c6b1dd282dac9a22d6,"trained by us, stage 2 epoch 500",SR model for Supplementary Table S1
+TATT last epoch (T'-last),recognizer_best_acc_0.pth,ba961cfdba84c9b47b3a46bbfa2e95edd78216e6d93a256f1892d6c2e06a784e,"trained by us",built-in CTC recognizer of T'-last

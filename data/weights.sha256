@@ -29,7 +29,7 @@ bb5792a68e367476abca029cbf8699abc805f3d3dc7e57aae45c8ec4f7b7cd00  PARSeq/parseq-
 cfaed2844cbb0f1547b8789f4d75c3220225f62fcfa556752582c65634bbc9bd  TRBA/trba-cfaed284.pt
 26d0fcf4ed83d4af268c6b2371d20afe15a6e78aae619f32bc193636ef6ede30  ViTSTR/vitstr-26d0fcf4.pt
 1d1e373e6d08bde09500a015436b87ae0f4c9bbd844c8c4fc7a8d9e3628325a7  ABINet/abinet-1d1e373e.pt
-b48b27feee969cffb6992c21f698bc0ab701d1abfda638eaee8f94ee1ea8570c  model_best_acc_0.pth  # TATT validation-selected (T') (phase27)
-8b046ea82766f3a1ab1800d7d9e699011ca277c75f7e2fd98d57350702a065cc  recognizer_best_acc_0.pth  # TATT validation-selected (T') (phase27)
-0f270f60e69a4a60d218820866279c8aac3427273444b3c6b1dd282dac9a22d6  model_best_acc_0.pth  # TATT last epoch (T'-last) (phase27)
-ba961cfdba84c9b47b3a46bbfa2e95edd78216e6d93a256f1892d6c2e06a784e  recognizer_best_acc_0.pth  # TATT last epoch (T'-last) (phase27)
+b48b27feee969cffb6992c21f698bc0ab701d1abfda638eaee8f94ee1ea8570c  model_best_acc_0.pth  # TATT validation-selected (T') (final verification run)
+8b046ea82766f3a1ab1800d7d9e699011ca277c75f7e2fd98d57350702a065cc  recognizer_best_acc_0.pth  # TATT validation-selected (T') (final verification run)
+0f270f60e69a4a60d218820866279c8aac3427273444b3c6b1dd282dac9a22d6  model_best_acc_0.pth  # TATT last epoch (T'-last) (final verification run)
+ba961cfdba84c9b47b3a46bbfa2e95edd78216e6d93a256f1892d6c2e06a784e  recognizer_best_acc_0.pth  # TATT last epoch (T'-last) (final verification run)

@@ -26,5 +26,5 @@
     "peak_vram_gib": 1.9,
     "alignment_mean_ms": 0.74
   },
-  "source": "phase26 repeated timing benchmark (NVIDIA GeForce RTX 3080), batch size 1 and 64"
+  "source": "repeated timing benchmark (NVIDIA GeForce RTX 3080), batch size 1 and 64"
 }

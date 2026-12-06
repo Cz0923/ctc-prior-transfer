@@ -12,7 +12,7 @@
     30,
     50
   ],
-  "weight": "/root/autodl-tmp/phase27/partA/finetune/weights/G5_seed2026_final.pth",
+  "weight": "/workdir/partA/finetune/weights/G5_seed2026_final.pth",
   "optimizer_saved": false,
   "loss_final_epoch": {
     "epoch": 50,

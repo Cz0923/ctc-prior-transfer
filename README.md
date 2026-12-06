@@ -2,8 +2,9 @@
 
 Code and per-image result ledgers for the manuscript
 
-> *Training-Free Text Prior Replacement via CTC Forced
-> Alignment for Scene Text Image Super-Resolution*, Pattern Recognition Letters.
+> Z. Zheng, H. Kong, *Training-Free Text Prior Replacement via CTC Forced
+> Alignment for Scene Text Image Super-Resolution*, Pattern Recognition Letters
+> (under review).
 
 This repository contains the CTC path alignment, the comparison prompt encodings,
 the two position-matching baselines (substitution and edit-distance matching), and
@@ -42,7 +43,7 @@ checkpoints, use the official v1.0.0 release assets from the PARSeq repository.
 
 The validation-selected checkpoints T' and T'-last (Supplementary Table S1 and
 Section 5.4) were trained in this work and are not distributed; their file names
-and SHA256 digests are listed in [`data/weights_phase27_tprime.csv`](data/weights_phase27_tprime.csv)
+and SHA256 digests are listed in [`data/weights_tprime.csv`](data/weights_tprime.csv)
 so that the released runs can be traced.
 
 ## Data preparation
@@ -76,7 +77,7 @@ for the full mapping. In short:
 | Table S3 (four external recognizers) | `results/final/manuscript_tableS3_external_recognizers.csv` |
 | Table 3 (fine-tuning) | `results/final/manuscript_table3_finetune.csv`, per-image `results/final/per_image/finetune_main/` |
 | Section 5.4 T' robustness (67.73 vs 66.61) | `results/final/per_image/tprime/E3.csv` and `results/final/per_image/finetune_tprime/G5/` |
-| C3-STISR full test set (69.72 %) | `results/final/aggregates/phase27_tableC3_full_test.csv` |
+| C3-STISR full test set (69.72 %) | `results/final/aggregates/c3_stisr_full_test.csv` |
 | Runtime (19.2 → 35.5 ms, 0.8 ms alignment) | `results/runtime/repeated_benchmark.csv`, `results/runtime/cost_benchmark.json` |
 
 The final cross-model, T'/T'-last and independent-set ledgers use a strict scoring
@@ -188,6 +189,20 @@ LICENSE
 requirements.txt
 ```
 
+## Citation
+
+If you use this implementation, please cite the accompanying manuscript:
+
+```bibtex
+@article{zheng2026ctcprior,
+  title   = {Training-Free Text Prior Replacement via {CTC} Forced Alignment for
+             Scene Text Image Super-Resolution},
+  author  = {Zheng, Zibo and Kong, Hoiio},
+  journal = {Pattern Recognition Letters},
+  year    = {2026},
+  note    = {Under review}
+}
+```
 
 and cite the upstream TATT, DPMN, C3-STISR, PARSeq and recognition-model papers
 listed in their official repositories.

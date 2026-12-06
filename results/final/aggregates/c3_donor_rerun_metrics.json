@@ -1,5 +1,5 @@
 {
-  "source": "/root/autodl-tmp/phase28/results/c3_donors/per_image_C3_donors.csv",
+  "source": "/workdir/results/c3_donors/per_image_C3_donors.csv",
   "bootstrap_n": 10000,
   "bootstrap_seed": 1234,
   "aster": {

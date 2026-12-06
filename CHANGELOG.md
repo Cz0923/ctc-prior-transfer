@@ -3,7 +3,7 @@
 ## 2026-12-05 (second update) — C3-STISR donor rows re-run
 
 - Re-ran the ABINet / TRBA / ViTSTR rows of Supplementary Table S3 with the final
-  phase27 C3-STISR pipeline (same cached donor prompts, four evaluators).  The
+  the final C3-STISR verification pipeline (same cached donor prompts, four evaluators).  The
   three rows and the PARSeq row now share one original-prior baseline (64.50% on
   the 3,473 held-out images), removing the 64.50 vs 64.47 inconsistency that came
   from mixing two earlier C3-STISR inference runs.
@@ -11,7 +11,7 @@
   68.33% (+3.83, [2.97, 4.75]), ViTSTR 68.47% (+3.97, [3.08, 4.90]); all CI
   lower bounds are positive.
 - Added `results/final/per_image/cross_model/C3_STISR_donor_recognizers.csv` and
-  `results/final/aggregates/phase28_c3_donor_metrics.json`; updated
+  `results/final/aggregates/c3_donor_rerun_metrics.json`; updated
   `results/final/manuscript_tableS3_external_recognizers.csv`.
 
 ## 2026-12-05 — final results sync (manuscript tables)
@@ -25,7 +25,7 @@
 - Added per-image ledgers of the final runs that post-date the first release:
   T'/T'-last inference, the corrected DPMN and C3-STISR runs, the independent-set
   runs, and the fine-tuning runs (main TATT and T').
-- Added `data/weights_phase27_tprime.csv` with the SHA256 digests of the T'/T'-last
+- Added `data/weights_tprime.csv` with the SHA256 digests of the T'/T'-last
   checkpoints (trained in this work, not distributed) and appended them to
   `data/weights.sha256`.
 - Updated `results/runtime/` with the repeated timing benchmark behind the
