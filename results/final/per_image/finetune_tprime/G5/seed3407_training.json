@@ -1,0 +1,136 @@
+{
+  "group": "G5",
+  "seed": 3407,
+  "epochs": 50,
+  "steps": 12750,
+  "training_minutes": 57.21802373727163,
+  "peak_vram_gib": 6.045517921447754,
+  "checkpoints": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "weight": "/root/autodl-tmp/phase27/partA/finetune/weights/G5_seed3407_final.pth",
+  "optimizer_saved": false,
+  "loss_final_epoch": {
+    "epoch": 50,
+    "steps_in_epoch": 255,
+    "total_steps": 12750,
+    "loss_avg": 2.651704043968051,
+    "l2_avg": 1.3056444962819418,
+    "tsc_avg": 1.3460595490885716,
+    "training_minutes": 57.21802373727163
+  },
+  "curve": [
+    {
+      "group": "G5",
+      "seed": 3407,
+      "epoch": 50,
+      "training_minutes": 57.21802373727163,
+      "metrics": {
+        "ASTER": {
+          "correct": 2915,
+          "total": 4373,
+          "accuracy_percent": 66.65904413446147
+        },
+        "CRNN": {
+          "correct": 2420,
+          "total": 4373,
+          "accuracy_percent": 55.3395838097416
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "ASTER": {
+      "easy": {
+        "correct": 1323,
+        "total": 1619,
+        "accuracy_percent": 81.7171093267449
+      },
+      "medium": {
+        "correct": 948,
+        "total": 1411,
+        "accuracy_percent": 67.18639262934089
+      },
+      "hard": {
+        "correct": 644,
+        "total": 1343,
+        "accuracy_percent": 47.95234549516009
+      },
+      "weighted": {
+        "correct": 2915,
+        "total": 4373,
+        "accuracy_percent": 66.65904413446147
+      }
+    },
+    "CRNN": {
+      "easy": {
+        "correct": 1062,
+        "total": 1619,
+        "accuracy_percent": 65.59604694255714
+      },
+      "medium": {
+        "correct": 799,
+        "total": 1411,
+        "accuracy_percent": 56.626506024096386
+      },
+      "hard": {
+        "correct": 559,
+        "total": 1343,
+        "accuracy_percent": 41.62323157110946
+      },
+      "weighted": {
+        "correct": 2420,
+        "total": 4373,
+        "accuracy_percent": 55.3395838097416
+      }
+    },
+    "MORAN": {
+      "easy": {
+        "correct": 1233,
+        "total": 1619,
+        "accuracy_percent": 76.15812229771464
+      },
+      "medium": {
+        "correct": 888,
+        "total": 1411,
+        "accuracy_percent": 62.93408929836995
+      },
+      "hard": {
+        "correct": 613,
+        "total": 1343,
+        "accuracy_percent": 45.64408041697692
+      },
+      "weighted": {
+        "correct": 2734,
+        "total": 4373,
+        "accuracy_percent": 62.52000914703865
+      }
+    },
+    "MGP-STR": {
+      "easy": {
+        "correct": 1384,
+        "total": 1619,
+        "accuracy_percent": 85.48486720197653
+      },
+      "medium": {
+        "correct": 987,
+        "total": 1411,
+        "accuracy_percent": 69.950389794472
+      },
+      "hard": {
+        "correct": 708,
+        "total": 1343,
+        "accuracy_percent": 52.717795979151155
+      },
+      "weighted": {
+        "correct": 3079,
+        "total": 4373,
+        "accuracy_percent": 70.40932997941917
+      }
+    }
+  }
+}

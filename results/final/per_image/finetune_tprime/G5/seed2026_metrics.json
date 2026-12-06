@@ -1,0 +1,98 @@
+{
+  "group": "G5",
+  "seed": 2026,
+  "epoch": 50,
+  "training_minutes": 58.16500171820323,
+  "peak_vram_gib": 6.045517921447754,
+  "metrics": {
+    "ASTER": {
+      "easy": {
+        "correct": 1322,
+        "total": 1619,
+        "accuracy_percent": 81.65534280420012
+      },
+      "medium": {
+        "correct": 950,
+        "total": 1411,
+        "accuracy_percent": 67.32813607370659
+      },
+      "hard": {
+        "correct": 651,
+        "total": 1343,
+        "accuracy_percent": 48.47356664184661
+      },
+      "weighted": {
+        "correct": 2923,
+        "total": 4373,
+        "accuracy_percent": 66.84198490738623
+      }
+    },
+    "CRNN": {
+      "easy": {
+        "correct": 1060,
+        "total": 1619,
+        "accuracy_percent": 65.47251389746758
+      },
+      "medium": {
+        "correct": 797,
+        "total": 1411,
+        "accuracy_percent": 56.484762579730685
+      },
+      "hard": {
+        "correct": 558,
+        "total": 1343,
+        "accuracy_percent": 41.548771407297096
+      },
+      "weighted": {
+        "correct": 2415,
+        "total": 4373,
+        "accuracy_percent": 55.22524582666362
+      }
+    },
+    "MORAN": {
+      "easy": {
+        "correct": 1243,
+        "total": 1619,
+        "accuracy_percent": 76.77578752316245
+      },
+      "medium": {
+        "correct": 894,
+        "total": 1411,
+        "accuracy_percent": 63.359319631467045
+      },
+      "hard": {
+        "correct": 611,
+        "total": 1343,
+        "accuracy_percent": 45.4951600893522
+      },
+      "weighted": {
+        "correct": 2748,
+        "total": 4373,
+        "accuracy_percent": 62.84015549965699
+      }
+    },
+    "MGP-STR": {
+      "easy": {
+        "correct": 1383,
+        "total": 1619,
+        "accuracy_percent": 85.42310067943174
+      },
+      "medium": {
+        "correct": 989,
+        "total": 1411,
+        "accuracy_percent": 70.0921332388377
+      },
+      "hard": {
+        "correct": 715,
+        "total": 1343,
+        "accuracy_percent": 53.23901712583768
+      },
+      "weighted": {
+        "correct": 3087,
+        "total": 4373,
+        "accuracy_percent": 70.59227075234394
+      }
+    }
+  },
+  "test_rows": 4373
+}
